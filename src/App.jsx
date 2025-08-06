@@ -38,17 +38,17 @@ import {
   where,
   limit,
 } from 'https://www.gstatic.com/firebasejs/9.15.0/firebase-firestore.js';
-
+//testg
 // --- FIREBASE CONFIGURATION ---
 // IMPORTANT: Replace this with your actual Firebase project configuration!
 const firebaseConfig = {
-  apiKey: 'AIzaSyA1OuVlj7WRoXsBt1B9ArI1CGS5SJWr9Xw',
-  authDomain: 'mobile-web-pro.firebaseapp.com',
-  projectId: 'mobile-web-pro',
-  storageBucket: 'mobile-web-pro.firebasestorage.app',
-  messagingSenderId: '687589710307',
-  appId: '1:687589710307:web:fe75dcd9f1939575f1e8d6',
-  measurementId: 'G-J860FFVMGF',
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
 
 // Initialize Firebase
