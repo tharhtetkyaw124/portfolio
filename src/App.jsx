@@ -97,26 +97,25 @@ const zoomIn = {
 
 // --- MOCK DATA ---
 const personalInfo = {
-  name: 'Alex Doe',
+  name: 'Thar Htet Kyaw',
   titles: [
     'IT Infrastructure Specialist',
     'Full-Stack Developer',
     'DevOps Enthusiast',
-    'Automation Expert',
   ],
-  email: 'alex.doe@example.com',
-  phone: '+1 (555) 123-4567',
-  location: 'San Francisco, CA',
-  resumeUrl: '#',
+  email: 'tharhtetkyaw.messi@gmail.com',
+  phone: '+959793664676',
+  location: 'Sanchaung Tsp, Yangon, Myanmar',
+  resumeUrl: 'https://pdflink.to/4d9368e3/',
   socials: {
-    github: 'https://github.com',
-    linkedin: 'https://linkedin.com',
+    github: 'https://github.com/tharhtetkyaw124',
+    linkedin: 'https://www.linkedin.com/in/thar-htet-kyaw-6a284418a/',
     twitter: 'https://twitter.com',
   },
 };
 const aboutMe = {
   story:
-    'With a foundation in robust IT infrastructure and a passion for elegant software solutions, I bridge the gap between hardware and code. My journey began in the world of Linux servers, virtualization, and enterprise storage, where I mastered the art of building resilient and scalable systems. Driven by a desire to automate and innovate, I transitioned into software development, embracing technologies like Python and JavaScript. Today, I leverage my dual expertise to build, deploy, and maintain full-stack applications, creating seamless experiences from the server to the screen.',
+    'Motivated and detail-oriented IT professional with 1 year experience in IT infrastructure, backup, and storage systems at ATOM Myanmar. Proven ability to support large-scale telecom environments, troubleshoot system issues, and contribute to system stability and performance improvements. Strong foundation in Linux (RHEL), cloud computing, and containerization technologies, with a keen interest in scalable, high-performance systems.',
   timeline: [
     {
       year: '2016',
@@ -153,122 +152,85 @@ const aboutMe = {
 };
 const education = [
   {
-    institution: 'University of California, Berkeley',
+    institution: 'University Of Computer Studies, Mandalay ',
     logo: 'https://placehold.co/100x100/e2e8f0/475569?text=UCB',
     degree: 'Bachelor of Science in Computer Science',
-    duration: 'Aug 2012 - May 2016',
+    duration: 'Dec 2016 - April 2024',
     description:
-      'Focused on algorithms, data structures, and systems programming, laying the groundwork for a career in technology.',
-    details: [
-      'GPA: 3.8/4.0',
-      "Dean's List (2015, 2016)",
-      'Relevant Coursework: Operating Systems, Database Design, Artificial Intelligence.',
-    ],
+      'Specialized in High Performance Computing (HPC). Focused on computer architecture, programming languages, data structures and cloud computing laying the groundwork for a career in technology.',
+    details: ['GPA: 3.8/4.0', 'Qualified for Master Degree'],
     transcriptUrl: '#',
-  },
-  {
-    institution: 'Online Learning Platforms',
-    logo: 'https://placehold.co/100x100/e2e8f0/475569?text=Certs',
-    degree: 'Continuing Education & Certifications',
-    duration: '2016 - Present',
-    description:
-      'Continuously updating skills through certified courses on platforms like Coursera, Udemy, and A Cloud Guru.',
-    details: [
-      'Completed over 20 courses on topics ranging from cloud architecture to advanced React.',
-      'Achieved multiple professional certifications listed below.',
-    ],
   },
 ];
 const workExperience = [
   {
-    company: 'Innovatech Solutions',
+    company: 'ATOM Myanmar Limited',
     logo: 'https://placehold.co/100x100/1e293b/94a3b8?text=IS',
-    title: 'Senior DevOps Engineer',
-    category: 'Infrastructure',
-    duration: 'Jun 2020 - Present',
-    location: 'San Francisco, CA',
+    title: 'Trainee Intern',
+    category: 'Infrastructure & Security',
+    duration: 'Mar 2025 - Present',
+    location: 'Yangon, Myanmar',
     responsibilities: [
-      'Designed and managed scalable, resilient CI/CD pipelines for a suite of microservices, reducing deployment times by 40%.',
-      'Automated cloud infrastructure provisioning and management on AWS using Terraform and Ansible.',
-      'Implemented a containerization strategy using Docker and Kubernetes, improving application portability and developer workflow.',
+      'Monitored daily backup operations and ensured successful full and incremental backups.',
+      'Deployed and configured the Snipe-IT asset management system using Docker; performed end-to-end data population by importing hardware inventory, assigning assets to users, and maintaining accurate lifecycle records.',
+      'Assisted in storage migration activities, ensuring smooth data transition with minimal downtime and no data loss.',
+    ],
+    tech: ['AWS', 'Kubernetes', 'Docker', 'Red Hat', 'Linux', 'VMware vSphere'],
+  },
+  {
+    company: 'ATOM Myanmar Telecommunication Company',
+    logo: 'https://placehold.co/100x100/1e293b/94a3b8?text=SU',
+    title: 'Trainee Intern',
+    category: 'Convergent Billing System',
+    duration: 'May 2024 - Feb 2025',
+    location: 'Yangon, Myanmar',
+    responsibilities: [
+      'Supported daily monitoring of CBS system health and performance.',
+      'Participated in offer configuration and parameter tuning for prepaid and postpaid plans.',
+      'Contributed to a CBS version upgrade project, gaining skills in communication, project management, and vendor management.',
+      'Participated in UAT support with business users for new product launches',
+      'Assisted in resolving system alarms.',
+      'Led the CBS application (BMPAPP) expansion project by successfully extending VM capacity to improve system performance and stability.',
     ],
     tech: [
-      'AWS',
-      'Kubernetes',
+      'Linux',
+      'VMware vSphere',
+      'Huawei CBS System',
       'Docker',
-      'Terraform',
-      'Ansible',
-      'Python',
-      'GitLab CI',
+      'kubernetes',
     ],
-  },
-  {
-    company: 'DataCorp',
-    logo: 'https://placehold.co/100x100/1e293b/94a3b8?text=DC',
-    title: 'Full-Stack Developer',
-    category: 'Development',
-    duration: 'Jul 2018 - Jun 2020',
-    location: 'Palo Alto, CA',
-    responsibilities: [
-      'Developed and maintained a customer-facing analytics dashboard using React, Redux, and D3.js.',
-      'Built RESTful APIs with Node.js and Express, connecting to a PostgreSQL database.',
-      'Collaborated with the infrastructure team to deploy applications, sparking an interest in DevOps practices.',
-    ],
-    tech: ['React', 'Node.js', 'PostgreSQL', 'JavaScript', 'D3.js', 'Heroku'],
-  },
-  {
-    company: 'State University IT',
-    logo: 'https://placehold.co/100x100/1e293b/94a3b8?text=SU',
-    title: 'Systems Administrator',
-    category: 'Infrastructure',
-    duration: 'May 2016 - Jul 2018',
-    location: 'Berkeley, CA',
-    responsibilities: [
-      'Managed a fleet of 200+ Linux (CentOS, Ubuntu) servers in a virtualized VMware environment.',
-      'Handled user administration, system backups, and security patching.',
-      'Wrote Bash scripts to automate routine maintenance tasks, saving an estimated 10 hours per week.',
-    ],
-    tech: ['Linux', 'VMware vSphere', 'Bash', 'NFS', 'Active Directory'],
   },
 ];
 const testimonials = [
   {
-    name: 'Jane Smith',
-    role: 'Project Manager, Innovatech',
+    name: 'Khin Myo Thant',
+    role: 'Senior Officer, ATOM Myanmar Limited',
     photo: 'https://placehold.co/100x100/e2e8f0/475569?text=JS',
     message:
-      'Alex is a rare talent who deeply understands both infrastructure and application development. His ability to bridge that gap was instrumental in the success of our flagship project. He is a master of automation and a true team player.',
+      'Thar Htet  is a rare talent who deeply understands both infrastructure and application development. His ability to bridge that gap was instrumental in the success of our flagship project. He is a master of automation and a true team player.',
   },
   {
-    name: 'Michael Chen',
-    role: 'Lead Software Engineer, DataCorp',
+    name: 'Veera Ko Ko Maung ',
+    role: 'Manager, ATOM Myanmar Limited',
     photo: 'https://placehold.co/100x100/e2e8f0/475569?text=MC',
     message:
       'Working with Alex was a fantastic experience. His code is clean, well-documented, and highly performant. He has a keen eye for detail and a proactive approach to problem-solving that makes him an invaluable asset to any development team.',
   },
-  {
-    name: 'Dr. Emily White',
-    role: 'Professor, UC Berkeley',
-    photo: 'https://placehold.co/100x100/e2e8f0/475569?text=EW',
-    message:
-      'Alex was one of the brightest students in my advanced systems course. His curiosity and passion for technology were evident from day one. I am not surprised to see the incredible career he has built for himself.',
-  },
 ];
 const skills = {
   infrastructure: [
-    { name: 'Linux Administration', level: 95 },
-    { name: 'Shell Scripting (Bash)', level: 90 },
+    { name: 'Linux Administration', level: 85 },
     { name: 'Virtualization (VMware)', level: 85 },
-    { name: 'Cloud (AWS)', level: 80 },
-    { name: 'Storage & Backup', level: 88 },
-    { name: 'Networking', level: 75 },
+    { name: 'Cloud (AWS)', level: 60 },
+    { name: 'Storage & Backup', level: 60 },
+    { name: 'Docker & Kubernetes', level: 75 },
   ],
   programming: [
-    { name: 'JavaScript (ES6+)', level: 90 },
-    { name: 'React.js', level: 92 },
-    { name: 'Node.js & Express', level: 85 },
-    { name: 'Python', level: 88 },
-    { name: 'API Integration', level: 95 },
+    { name: 'JavaScript', level: 80 },
+    { name: 'React.js', level: 80 },
+    { name: 'Node.js & Express', level: 80 },
+    { name: 'Python', level: 60 },
+    { name: 'HTML & CSS', level: 95 },
     { name: 'Databases (SQL/NoSQL)', level: 80 },
   ],
 };
@@ -306,20 +268,19 @@ const projects = [
 ];
 const certifications = [
   {
-    name: 'Red Hat Certified System Administrator (RHCSA)',
-    year: '2018',
-    issuer: 'Red Hat',
-  },
-  { name: 'CompTIA Security+', year: '2019', issuer: 'CompTIA' },
-  {
-    name: 'AWS Certified Solutions Architect - Associate',
-    year: '2021',
-    issuer: 'Amazon Web Services',
+    name: 'Linux Essentials Certificate',
+    year: '2024',
+    issuer: 'Cisco Networking Academy program.',
   },
   {
-    name: 'Certified Kubernetes Administrator (CKA)',
-    year: '2023',
-    issuer: 'The Linux Foundation',
+    name: 'AWS Compute - Knowledge Badge Readiness Path',
+    year: '2024',
+    issuer: 'Amazon Web Services Training and Certification.',
+  },
+  {
+    name: 'Docker & Kubernetes: The Practical Guide',
+    year: '2022',
+    issuer: 'Udemy',
   },
 ];
 
@@ -1098,11 +1059,14 @@ const About = () => (
         whileInView='show'
         viewport={{ once: true, amount: 0.2 }}
       >
-        <img
-          src='https://placehold.co/600x600/1e293b/94a3b8?text=Illustration'
-          alt='Abstract illustration'
-          className='rounded-lg shadow-2xl w-full h-auto'
-        />
+        <a href='https://imgbb.com/'>
+          <img
+            src='https://i.ibb.co/tp0jMYYz/19817.jpg'
+            alt='19817'
+            border='0'
+            className='rounded-lg shadow-2xl w-full h-auto'
+          />
+        </a>
       </motion.div>
       <motion.div
         variants={fadeInRight}
